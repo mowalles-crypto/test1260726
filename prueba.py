@@ -12,6 +12,7 @@
       --win: #43d97b;
       --draw: #f4be38;
       --cell-size: min(22vw, 80px);
+      print ('לצורך בדיקה')
     }
     body {
       background: var(--secondary);
